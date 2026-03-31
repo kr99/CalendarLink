@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Kimball - Kristin Neff 3-Episode Feed</title>
+    <link>https://example.com/</link>
+    <description>3 Kristin Neff episodes. 1 confirmed audio enclosure; 2 link-only placeholders.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Mar 2026 00:00:00 GMT</lastBuildDate>
+    <ttl>60</ttl>
+
+    <item>
+      <title>Dump Your Inner Drill Sergeant</title>
+      <link>https://omny.fm/shows/the-happiness-lab-with-dr-laurie-santos/dump-your-inner-drill-sergeant</link>
+      <guid isPermaLink="false">kimball-kristin-neff-dump-your-inner-drill-sergeant</guid>
+      <pubDate>Sun, 03 Jan 2021 00:00:00 GMT</pubDate>
+      <description>The Happiness Lab with Dr. Laurie Santos.</description>
+      <enclosure url="https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/96c5c41e-0bc8-4661-b184-ae32006cd726/9d01ea00-df9f-4a0e-88c9-ae320077fffb/audio.mp3?download=true" length="0" type="audio/mpeg" />
+      <itunes:author>The Happiness Lab with Dr. Laurie Santos</itunes:author>
+      <itunes:duration>37:00</itunes:duration>
+    </item>
+
+    <item>
+      <title>Being Kind to Yourself</title>
+      <link>https://www.hiddenbrain.org/podcast/being-kind-to-yourself/</link>
+      <guid isPermaLink="false">kimball-kristin-neff-being-kind-to-yourself</guid>
+      <pubDate>Mon, 04 Sep 2023 00:00:00 GMT</pubDate>
+      <description>Hidden Brain. Link-only placeholder item.</description>
+      <itunes:author>Hidden Brain</itunes:author>
+      <itunes:duration>52:00</itunes:duration>
+    </item>
+
+    <item>
+      <title>Your Questions Answered: Kristin Neff on Self-Compassion</title>
+      <link>https://podcasts.apple.com/us/podcast/your-questions-answered-kristin-neff-on-self-compassion/id1028908750?i=1000635107823</link>
+      <guid isPermaLink="false">kimball-kristin-neff-your-questions-answered</guid>
+      <pubDate>Mon, 06 Nov 2023 00:00:00 GMT</pubDate>
+      <description>Hidden Brain. Link-only placeholder item.</description>
+      <itunes:author>Hidden Brain</itunes:author>
+      <itunes:duration>35:00</itunes:duration>
+    </item>
+  </channel>
+</rss>
